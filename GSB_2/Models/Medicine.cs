@@ -30,6 +30,22 @@ namespace GSB_2.Models
             this.Description = description;
             this.Molecule = molecule;
         }
+        
+        //Ceci est une surcharge du constructeur, elle permettra la création d'objet User qui sera instancier avec les valeur passer en paramètre
+        public Medicine(int medicineId, string name, int dosage, string description, string molecule)
+        {
+            this.MedicineId = medicineId;   
+            this.Name = name;
+            this.Dosage = dosage;
+            this.Description = description;
+            this.Molecule = molecule;
+        }
+        
+        //Ceci est une surcharge du constructeur, elle permettra la création d'objet User qui sera instancier avec les valeur passer en paramètre
+        public Medicine( string name)
+        { 
+            this.Name = name;
+        }
 
     }
 }

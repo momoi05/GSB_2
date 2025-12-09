@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static iText.StyledXmlParser.Jsoup.Select.Evaluator;
 
 namespace GSB_2.Models
 {
@@ -27,6 +28,21 @@ namespace GSB_2.Models
             this.Name = name;
             this.Firstname = firstname;
             this.Role = role;
+        }
+        
+        //Ceci est une surcharge du constructeur, elle permettra la création d'objet User qui sera instancier avec les valeur passer en paramètre
+        public User(string name, string firstname)
+        {
+            this.Name = name;
+            this.Firstname = firstname;
+        }
+
+        //Ceci est une surcharge du constructeur, elle permettra la création d'objet User qui sera instancier avec les valeur passer en paramètre
+        public User(int id, string name, string firstname)
+        {
+            this.UserId = id;
+            this.Name = name;
+            this.Firstname = firstname;
         }
 
     }

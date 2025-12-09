@@ -117,4 +117,30 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pictureBox1.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAABGdBTUEAALGPC/xhBQAABGlJREFUaEPt
+        mUuIHFUUhltXKrpU3PjIxkcCvgXxBdmIiyQ4dt9zE3XhRiUbg8ZoZrrOnXIhEVF8IIIguFCM74UR3ITp
+        PqdmgkIUhDEQ1IXgMjHowmCMRm6PXXPrr+rpvv2YZNEfHOiZ/z+PW1Vdr67VpkyZsq6kM0uXJUb3OFJh
+        0j+c1TM+Vj5n6qzuSU3rcsw7J0is3MdWf+sOPXCQnkhM636st+44Ui4NN2yQpFh/4szV9YbSIEEw6VeJ
+        kV3NhtyZ1g9dl8zI9f6zs7LLa+gPw9fGfhOBSb/E5j6a1N6B3n6wkYewjg+2egC9Y8VZ/R2b+i2Ovlj8
+        HsO6vhf6xgJbPVVoRPoBekbF14Q9cwo9I+GsHi80oIW70DMumia7GzbYcfQMBZN8HhZuPrh0FXqqSE3r
+        Ymf1Dbb6tSP9xpG8+ey2xUvQV0W6vXU1LOZT9ESRmqWbioto3YEeJK2l57PVPwuDFEJOeg/mIStnudW8
+        dJSzWViIrb6LOvKUOXRhefDqSLcevgjzEab2e2EO6gOBFzvUq8Bh2epyQrLbhyP9AXXMr6KYI03U+xIW
+        aG6XK1BHnJXXwpxZo5eix9+HFRZq9BX0IImRDbGLz4EL1T+oVxE2c5T1vDgy6SOxgzHpv4PULuGHzxON
+        WNSriBkuxuvxwwc5A23YDrGNPDE5Md4u0TnN+uJt0UmRjWK8XcKcOau3oF6CSV/tJjDpJ6j3Imw0b/V5
+        1Lsw6QvDLKRwYabsZdRLONIf84WY7HHUe9E5xQYDcqN9D3qaJPeGHn+rj55eOKM7g9yjqJcoDFOXm1Ff
+        i8LZZXXrfdEJ+L/3Yv5asMluDfNRLxGanzPZlaj3AwfuFZjXD7z/Qr1EaJ4fYiEeR5Ifnhhs5Qj6B8Hf
+        rA69EL87UY8hMdqYt9k+trLPmWwG9RjYtm+PXchyvhDKnkT9bOFnCRbyPeolnNWX8gTSNupnCyZZWJ1L
+        XkS9hL/YRO3CdSKciW12I+qVnOsLQa0nbOV0nmh0J+rrTbMhD68eVvo36j3xZ5hhtkD6aOsCtrKXSX4N
+        88PwGttsb7r1QN8nxC5hfkKtB1Bfk8IA1N6Meoiz+j4OPHCQfoz1QvyzeuhHvS9MOtenwHmO9HBpsOFj
+        OU3PlF5KFDyks6gPRLGISPf/iZV3KgbpBFs9zSSvc31xU7FarcY7Fjd1NKur38FyfJj7Kfso1IrVIkhs
+        8VVmYmRb5Y3hihb9YoBJEqyTB7U3h3/PGt2I+VH4Y7jUpNBQH8OcWJyVJ0p1g2CbfYY5Q1H5Iw5pfqiN
+        C0ealfvICfSNBL7EZqs/oWdUnJWfiwvJ/kLPWGCSY7jFkka2BX2x+O8e1nWkx9A3Vtjq/lLTTmPZjd5+
+        MMkzpTore3s/eifC7MzBa7A5xLf//7Jb94/LPvxn/4suW/muwp9HYhauxX4Th037aRxk2PB7B+uvO4nN
+        tjirJ3G4ftE5gYz45DgxZs3Bjc7qW470l9LgnRtGeXvg54kpU6aMjf8AMEFP9/AQFfIAAAAASUVORK5C
+        YII=
+</value>
+  </data>
 </root>

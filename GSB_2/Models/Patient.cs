@@ -6,7 +6,7 @@
         public int PatientId { get; set; }
         public int UserId { get; set; }
         public string Name { get; set; }
-        public string FirstName { get; set; }
+        public string Firstname { get; set; }
         public int Age { get; set; }
         public bool Gender { get; set; }
 
@@ -15,15 +15,24 @@
         public Patient() { }
 
         //Ceci est une surcharge du constructeur, elle permettra la création d'objet User qui sera instancier avec les valeur passer en paramètre
-        public Patient(int patientId, int userId, string name,string firstname, int age, bool gender)
+        public Patient(int patientId, int userId, string name, string firstname, int age, bool gender)
         {
             this.PatientId = patientId;   
             this.UserId = userId;   
             this.Name = name;
-            this.FirstName = firstname;
+            this.Firstname = firstname;
             this.Age = age;
             this.Gender = gender;
         }
 
+        //Ceci est une surcharge du constructeur, elle permettra la création d'objet User qui sera instancier avec les valeur passer en paramètre
+        public Patient(string name, string firstname)
+        {
+            this.Name = name;
+            this.Firstname = firstname;
+
+        }
+
+        public override string ToString() => Name + " - " + Firstname;
     }
 }
