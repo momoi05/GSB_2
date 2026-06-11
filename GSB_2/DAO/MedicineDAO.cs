@@ -22,7 +22,11 @@ namespace GSB_2.DAO
                     connection.Open();
                     MySqlCommand myCommand = new MySqlCommand();
                     myCommand.Connection = connection;
-                    myCommand.CommandText = @"SELECT * FROM medicine";
+                    myCommand.CommandText = @"SELECT *, molecule.id, molecule.nom FROM medicine 
+                                            JOIN medicament_molecule 
+                                                ON medicament_molecule.id_medicine = medicine.id_medicine
+                                            JOIN molecule 
+                                                ON molecule.id = medicament_molecule.molecule_id ";
 
                     //execute la commande et lis les résultats.
                     using var myReader = myCommand.ExecuteReader();
@@ -35,7 +39,7 @@ namespace GSB_2.DAO
                                 myReader.GetString("name"),
                                 myReader.GetInt32("dosage"),
                                 myReader.GetString("description"),
-                                myReader.GetString("molecule")
+                                myReader.GetString("nom")
                                 );
                             listMedicine.Add(medicine);
                         }
@@ -65,7 +69,12 @@ namespace GSB_2.DAO
                     connection.Open();
                     MySqlCommand myCommand = new MySqlCommand();
                     myCommand.Connection = connection;
-                    myCommand.CommandText = @"SELECT * FROM medicine WHERE id_medicine= @id";
+                    myCommand.CommandText = @"SELECT *, molecule.id, molecule.nom FROM medicine 
+                                            JOIN medicament_molecule 
+                                                ON medicament_molecule.id_medicine = medicine.id_medicine
+                                            JOIN molecule 
+                                                ON molecule.id = medicament_molecule.molecule_id   
+                                                WHERE id_medicine= @id";
                     myCommand.Parameters.AddWithValue("id", id);
 
                     //execute la commande et lis les résultats.
@@ -76,7 +85,7 @@ namespace GSB_2.DAO
                             medicineId = myReader.GetInt32("id_medicine");
                             name = myReader.GetString("name");
                             description = myReader.GetString("description");
-                            molecule = myReader.GetString("molecule");
+                            molecule = myReader.GetString("nom");
                             dosage = myReader.GetInt32("dosage");
                         }
                         else
