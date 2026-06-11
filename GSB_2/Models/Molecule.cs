@@ -15,5 +15,7 @@
             this.MoleculeId = moleculeId;
             this.Nom = nom;
         }
+
+        public override string ToString() => Nom;
     }
 }

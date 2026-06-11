@@ -37,7 +37,9 @@
             label2 = new Label();
             label3 = new Label();
             label4 = new Label();
+            pictureBox2 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // button_login
@@ -115,12 +117,23 @@
             label4.TabIndex = 7;
             label4.Text = "*";
             // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(12, 12);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(100, 100);
+            pictureBox2.SizeMode = PictureBoxSizeMode.AutoSize;
+            pictureBox2.TabIndex = 8;
+            pictureBox2.TabStop = false;
+            // 
             // Form2
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(982, 453);
+            Controls.Add(pictureBox2);
             Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(label2);
@@ -132,6 +145,7 @@
             Name = "Form2";
             Text = "Identification";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -146,5 +160,6 @@
         private Label label2;
         private Label label3;
         private Label label4;
+        private PictureBox pictureBox2;
     }
 }

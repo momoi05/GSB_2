@@ -31,7 +31,6 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form_addMedicine));
             textBoxName = new TextBox();
             textBoxDosage = new TextBox();
-            textBoxMolecule = new TextBox();
             textBoxDescription = new TextBox();
             label1 = new Label();
             label2 = new Label();
@@ -44,6 +43,8 @@
             label6 = new Label();
             label7 = new Label();
             label8 = new Label();
+            comboBox_molecule = new ComboBox();
+            listBox_molecules = new ListBox();
             SuspendLayout();
             // 
             // textBoxName
@@ -60,16 +61,9 @@
             textBoxDosage.Size = new Size(161, 27);
             textBoxDosage.TabIndex = 1;
             // 
-            // textBoxMolecule
-            // 
-            textBoxMolecule.Location = new Point(147, 152);
-            textBoxMolecule.Name = "textBoxMolecule";
-            textBoxMolecule.Size = new Size(161, 27);
-            textBoxMolecule.TabIndex = 2;
-            // 
             // textBoxDescription
             // 
-            textBoxDescription.Location = new Point(147, 194);
+            textBoxDescription.Location = new Point(147, 302);
             textBoxDescription.Multiline = true;
             textBoxDescription.Name = "textBoxDescription";
             textBoxDescription.Size = new Size(161, 97);
@@ -105,7 +99,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(53, 197);
+            label4.Location = new Point(53, 305);
             label4.Name = "label4";
             label4.Size = new Size(85, 20);
             label4.TabIndex = 7;
@@ -124,7 +118,7 @@
             // valider
             // 
             valider.ForeColor = Color.LimeGreen;
-            valider.Location = new Point(142, 312);
+            valider.Location = new Point(142, 420);
             valider.Name = "valider";
             valider.Size = new Size(94, 29);
             valider.TabIndex = 9;
@@ -157,7 +151,7 @@
             // 
             label6.AutoSize = true;
             label6.ForeColor = Color.Red;
-            label6.Location = new Point(133, 194);
+            label6.Location = new Point(133, 302);
             label6.Name = "label6";
             label6.Size = new Size(15, 20);
             label6.TabIndex = 29;
@@ -183,11 +177,29 @@
             label8.TabIndex = 31;
             label8.Text = "*";
             // 
+            // comboBox_molecule
+            // 
+            comboBox_molecule.FormattingEnabled = true;
+            comboBox_molecule.Location = new Point(147, 152);
+            comboBox_molecule.Name = "comboBox_molecule";
+            comboBox_molecule.Size = new Size(161, 28);
+            comboBox_molecule.TabIndex = 32;
+            // 
+            // listBox_molecules
+            // 
+            listBox_molecules.FormattingEnabled = true;
+            listBox_molecules.Location = new Point(147, 186);
+            listBox_molecules.Name = "listBox_molecules";
+            listBox_molecules.Size = new Size(161, 104);
+            listBox_molecules.TabIndex = 33;
+            // 
             // Form_addMedicine
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(382, 353);
+            ClientSize = new Size(382, 492);
+            Controls.Add(listBox_molecules);
+            Controls.Add(comboBox_molecule);
             Controls.Add(label8);
             Controls.Add(label7);
             Controls.Add(label6);
@@ -200,7 +212,6 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(textBoxDescription);
-            Controls.Add(textBoxMolecule);
             Controls.Add(textBoxDosage);
             Controls.Add(textBoxName);
             Name = "Form_addMedicine";
@@ -213,7 +224,6 @@
 
         private TextBox textBoxName;
         private TextBox textBoxDosage;
-        private TextBox textBoxMolecule;
         private TextBox textBoxDescription;
         private Label label1;
         private Label label2;
@@ -226,5 +236,7 @@
         private Label label6;
         private Label label7;
         private Label label8;
+        private ComboBox comboBox_molecule;
+        private ListBox listBox_molecules;
     }
 }
